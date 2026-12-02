@@ -23,6 +23,18 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-01
+
+**Worked on:** Created catalog for BHR batteries\
+**Completed:** -\
+**Next:** Gave Aiden and Nathan add any additional batteries\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** -\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
 ## 2026-11-23
 
 **Worked on:** Revised the Far-Out requirements for the whole avionics package. Separated these out into sub-systems. Helped Lucie get Github desktop set up and Obsidian set up.\
