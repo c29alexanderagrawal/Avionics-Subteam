@@ -27,20 +27,16 @@
           "text": "Published the Starter Flight Computer parts list and Lessons 1–3 for the new-member practice board."
         }
       ],
-      "consolidatedAt": "2026-11-24T04:43:00Z",
-      "focus": "Breaking the FAR-OUT competition requirements down by avionics subsystem while running the Mission Control dashboard. On Nov 23 he revised the FAR-OUT requirements for the whole avionics package and separated them into per-subsystem requirements, and helped Lucie get GitHub Desktop and Obsidian set up for that requirements work. Next he plans to push the split requirements into the individual subsystem folders on GitHub and check with Aydan on what the GSE system will use. On Nov 19 he looked up metrics for evaluating candidate flight computer chips and went over BPS.space pyro setups with Max and Peter.",
+      "consolidatedAt": "2026-12-02T04:47:00Z",
+      "focus": "Cataloging Blue Horizon's batteries while breaking the FAR-OUT requirements down by avionics subsystem and running the Mission Control dashboard. On Dec 1 he created a catalog of BHR batteries; next, Aiden and Nathan are to add any additional batteries to it. On Nov 23 he revised the FAR-OUT requirements for the whole avionics package, separated them into per-subsystem requirements, and helped Lucie set up GitHub Desktop and Obsidian.",
       "latest": {
         "blockers": "",
         "collabNote": "",
-        "date": "2026-11-23",
-        "helped": [
-          "lucie"
-        ],
-        "helpedBy": [
-          "lucie"
-        ],
-        "next": "Still need to push this to github and to individual sub-system folders. Need to talk to Aydan to figure out what the GSE system is going to use.",
-        "workedOn": "Revised the Far-Out requirements for the whole avionics package. Separated these out into sub-systems. Helped Lucie get Github desktop set up and Obsidian set up."
+        "date": "2026-12-01",
+        "helped": [],
+        "helpedBy": [],
+        "next": "Gave Aiden and Nathan add any additional batteries",
+        "workedOn": "Created catalog for BHR batteries"
       },
       "name": "Alex",
       "parts": [],
@@ -82,6 +78,10 @@
       ],
       "recentUpdates": [
         {
+          "date": "2026-12-01",
+          "workedOn": "Created catalog for BHR batteries"
+        },
+        {
           "date": "2026-11-23",
           "workedOn": "Revised the Far-Out requirements for the whole avionics package. Separated these out into sub-systems. Helped Lucie get Github desktop set up and Obsidian set up."
         },
@@ -108,10 +108,6 @@
         {
           "date": "2026-11-12",
           "workedOn": "Added schedules to Mission Control Dashboard"
-        },
-        {
-          "date": "2026-11-12",
-          "workedOn": "Added Mission Control website with Claude"
         }
       ],
       "role": "Primary flight computer",
@@ -176,11 +172,11 @@
         ],
         "summary": "Worked with Lucie on the radio requirements and her GitHub/Obsidian setup, with Max and Peter on chip evaluation and pyro setups, and with Caleb, Peter and Dean Dezel on airbrakes sensing and Caleb and Nathan Aldridge on controls requirements."
       },
-      "updatedAt": "2026-11-24T00:00:26.468Z",
+      "updatedAt": "2026-12-01T23:50:29.423Z",
       "workingOn": []
     },
-    "updatedAt": "2026-11-24T04:41:56.927011Z",
-    "version": 11
+    "updatedAt": "2026-12-02T04:41:24.622765Z",
+    "version": 12
   },
   "caleb": {
     "data": {

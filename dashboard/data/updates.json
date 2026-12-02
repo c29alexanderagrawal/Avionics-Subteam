@@ -364,6 +364,28 @@
     "updatedAt": "2026-11-17T04:42:34.887734Z",
     "version": 3
   },
+  "s0dco9hck8cxpcfsd26b": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "0cbb4b1a198ef6710cd726be22c1a2e3f05dcb31",
+      "committedAt": "2026-12-02T04:45:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-02T04:47:00Z",
+      "date": "2026-12-01",
+      "helped": [],
+      "helpedBy": [],
+      "member": "alex",
+      "next": "Gave Aiden and Nathan add any additional batteries",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-01T23:50:29.423Z",
+      "workedOn": "Created catalog for BHR batteries"
+    },
+    "updatedAt": "2026-12-02T04:41:28.849795Z",
+    "version": 3
+  },
   "ut0dvgzzsswpiftwyrb0": {
     "data": {
       "blockers": "",
