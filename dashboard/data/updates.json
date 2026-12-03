@@ -120,6 +120,28 @@
     "updatedAt": "2026-11-13T05:37:12.257053Z",
     "version": 4
   },
+  "cw37n6bt9e0n8k238jpy": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "eb36179d5424c8425c51b019126f36ab263214fa",
+      "committedAt": "2026-12-03T04:41:35Z",
+      "completed": "Starting to learn more about specific components and different options",
+      "consolidatedAt": "2026-12-03T04:43:00Z",
+      "date": "2026-12-02",
+      "helped": [],
+      "helpedBy": [],
+      "member": "peter",
+      "next": "Continue Research",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-02T19:55:44.674Z",
+      "workedOn": "Did lots more research on Pyrotechnic System"
+    },
+    "updatedAt": "2026-12-03T04:42:21.976738Z",
+    "version": 3
+  },
   "fsdv8djks7p690h4mg90": {
     "data": {
       "blockers": "",
@@ -435,6 +457,31 @@
       "workedOn": "Added Mission Control website with Claude"
     },
     "updatedAt": "2026-11-13T05:37:12.269347Z",
+    "version": 3
+  },
+  "vurk7a0otnbds19xm058": {
+    "data": {
+      "blockers": "",
+      "collabNote": "Discussed how radio connects to GSE and module fits in",
+      "commit": "eb36179d5424c8425c51b019126f36ab263214fa",
+      "committedAt": "2026-12-03T04:41:35Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-03T04:43:00Z",
+      "date": "2026-12-02",
+      "helped": [],
+      "helpedBy": [
+        "alex",
+        "caleb"
+      ],
+      "member": "lucie",
+      "next": "Continue researching radio modules and previous work",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-03T00:00:44.467Z",
+      "workedOn": "I researched more telemetry/radio modules such as the 100 mW SiK radio and Safran’s HyperLink telemetry transmitters. I also researched what colleges have done for telemetry."
+    },
+    "updatedAt": "2026-12-03T04:42:21.983597Z",
     "version": 3
   },
   "wgo21lguxxqoavrjo3k7": {

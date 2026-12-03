@@ -136,7 +136,7 @@
         ],
         "helped": [
           {
-            "count": 3,
+            "count": 4,
             "member": "lucie"
           },
           {
@@ -170,13 +170,13 @@
             "member": "max"
           }
         ],
-        "summary": "Worked with Lucie on the radio requirements and her GitHub/Obsidian setup, with Max and Peter on chip evaluation and pyro setups, and with Caleb, Peter and Dean Dezel on airbrakes sensing and Caleb and Nathan Aldridge on controls requirements."
+        "summary": "Worked with Lucie on radio requirements, radio-to-GSE integration (with Caleb) and her GitHub/Obsidian setup, with Max and Peter on chip evaluation and pyro setups, and with Caleb, Peter and Dean Dezel on airbrakes sensing and Caleb and Nathan Aldridge on controls requirements."
       },
       "updatedAt": "2026-12-01T23:50:29.423Z",
       "workingOn": []
     },
-    "updatedAt": "2026-12-02T04:41:24.622765Z",
-    "version": 12
+    "updatedAt": "2026-12-03T04:42:16.875187Z",
+    "version": 13
   },
   "caleb": {
     "data": {
@@ -201,6 +201,10 @@
           {
             "count": 1,
             "member": "max"
+          },
+          {
+            "count": 1,
+            "member": "lucie"
           }
         ],
         "helpedBy": [
@@ -213,13 +217,13 @@
             "member": "max"
           }
         ],
-        "summary": "Worked with Alex on controls requirements (with Nathan Aldridge) and airbrakes sensing and simulation with Peter and Dean Dezel, and with Max on IMU configuration."
+        "summary": "Worked with Alex on controls requirements (with Nathan Aldridge) and airbrakes sensing and simulation with Peter and Dean Dezel, with Max on IMU configuration, and with Lucie and Alex on how the radio connects to GSE."
       },
       "updatedAt": null,
       "workingOn": []
     },
-    "updatedAt": "2026-11-19T17:14:03.051022Z",
-    "version": 5
+    "updatedAt": "2026-12-03T04:42:16.881354Z",
+    "version": 6
   },
   "lucie": {
     "data": {
@@ -229,18 +233,19 @@
           "text": "Wired the starter board's USB subsystem (receptacle, headers and ESD protection) into the KiCad schematic, moving to a smaller USB receptacle after review."
         }
       ],
-      "consolidatedAt": "2026-11-24T04:43:00Z",
-      "focus": "Researching radio telemetry modules for the radio subsystem while finishing the starter board's regulator in KiCad. On Nov 23 she researched candidate radio modules and worked through the radio requirements and parameters with Alex, who also helped her get GitHub Desktop and Obsidian set up. Next she is evaluating more modules such as the RFD 900x. On Nov 18 she rebuilt the starter board and continued the voltage regulator circuit.",
+      "consolidatedAt": "2026-12-03T04:43:00Z",
+      "focus": "Researching radio telemetry modules for the FAR-OUT rocket's radio subsystem. On Dec 2 she looked at more telemetry options, including a 100 mW SiK radio and Safran's HyperLink telemetry transmitters, and researched what other college teams have used for telemetry. She also discussed with Alex and Caleb how the radio connects to GSE and where the module fits in. Next she is continuing to research radio modules and previous teams' work, building on her Nov 23 module survey and requirements discussion with Alex.",
       "latest": {
         "blockers": "",
-        "collabNote": "",
-        "date": "2026-11-23",
+        "collabNote": "Discussed how radio connects to GSE and module fits in",
+        "date": "2026-12-02",
         "helped": [],
         "helpedBy": [
-          "alex"
+          "alex",
+          "caleb"
         ],
-        "next": "Research more modules like RFD 900x",
-        "workedOn": "Researched modules and discussed requirements and parameters with Alex"
+        "next": "Continue researching radio modules and previous work",
+        "workedOn": "I researched more telemetry/radio modules such as the 100 mW SiK radio and Safran’s HyperLink telemetry transmitters. I also researched what colleges have done for telemetry."
       },
       "name": "Lucie",
       "parts": [],
@@ -261,6 +266,10 @@
         }
       ],
       "recentUpdates": [
+        {
+          "date": "2026-12-02",
+          "workedOn": "I researched more telemetry/radio modules such as the 100 mW SiK radio and Safran’s HyperLink telemetry transmitters. I also researched what colleges have done for telemetry."
+        },
         {
           "date": "2026-11-23",
           "workedOn": "Researched modules and discussed requirements and parameters with Alex"
@@ -285,17 +294,21 @@
         ],
         "helpedBy": [
           {
-            "count": 3,
+            "count": 4,
             "member": "alex"
+          },
+          {
+            "count": 1,
+            "member": "caleb"
           }
         ],
-        "summary": "Worked with Alex on the radio requirements and parameters and her GitHub/Obsidian setup, and earlier on the starter board's USB section, where his review led to a smaller USB receptacle."
+        "summary": "Worked with Alex and Caleb on how the radio connects to GSE, and with Alex on radio requirements, her GitHub/Obsidian setup and the starter board's USB section."
       },
-      "updatedAt": "2026-11-24T00:04:32.220Z",
+      "updatedAt": "2026-12-03T00:00:44.467Z",
       "workingOn": []
     },
-    "updatedAt": "2026-11-24T04:42:04.202432Z",
-    "version": 5
+    "updatedAt": "2026-12-03T04:42:16.860784Z",
+    "version": 6
   },
   "max": {
     "data": {
@@ -370,16 +383,16 @@
           "text": "Added the SWD debug/programming header and a MOSFET-driven buzzer circuit to the L1 STM32 board schematic."
         }
       ],
-      "consolidatedAt": "2026-11-20T04:44:00Z",
-      "focus": "Starting the pyrotechnic system design for the FAR-OUT rocket after finishing key sections of the L1 STM32 board schematic. On Nov 19 he began researching pyro system approaches and went over BPS.space pyro setups with Alex, and plans to study recovery videos over the break. On Nov 17 he completed the board's 10-pin 1.27 mm SWD header (Samtec FTSH-105-01) and a buzzer circuit driving a CSS-J4B20 through an AO3400A N-MOSFET with a 10k gate pull-down and 1N4148W flyback diode; pyro circuits and footprint updates are next on that board.",
+      "consolidatedAt": "2026-12-03T04:43:00Z",
+      "focus": "Researching the pyrotechnic system for the FAR-OUT rocket. On Dec 2 he did a larger round of pyro system research, starting to learn about specific components and compare the different options. This builds on his Nov 19 start, when he went over BPS.space pyro setups with Alex, and follows his L1 STM32 board work (SWD header and MOSFET-driven buzzer). Next is continued research.",
       "latest": {
         "blockers": "",
         "collabNote": "",
-        "date": "2026-11-19",
+        "date": "2026-12-02",
         "helped": [],
         "helpedBy": [],
-        "next": "Watch recovery videos over break to familiarize myself",
-        "workedOn": "Began research on Pyrotechnic System for far out rocket"
+        "next": "Continue Research",
+        "workedOn": "Did lots more research on Pyrotechnic System"
       },
       "name": "Peter",
       "parts": [],
@@ -400,6 +413,10 @@
         }
       ],
       "recentUpdates": [
+        {
+          "date": "2026-12-02",
+          "workedOn": "Did lots more research on Pyrotechnic System"
+        },
         {
           "date": "2026-11-19",
           "workedOn": "Began research on Pyrotechnic System for far out rocket"
@@ -426,11 +443,11 @@
         ],
         "summary": "Worked with Alex on pyro setups on Nov 19 and on airbrakes sensing and simulation with Alex, Caleb and Dean Dezel on Nov 18."
       },
-      "updatedAt": "2026-11-19T23:59:04.770Z",
+      "updatedAt": "2026-12-02T19:55:44.674Z",
       "workingOn": []
     },
-    "updatedAt": "2026-11-20T04:42:45.349359Z",
-    "version": 5
+    "updatedAt": "2026-12-03T04:42:16.866744Z",
+    "version": 6
   },
   "zach": {
     "data": {
