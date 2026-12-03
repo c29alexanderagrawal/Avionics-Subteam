@@ -23,6 +23,18 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-02
+
+**Worked on:** I researched more telemetry/radio modules such as the 100 mW SiK radio and Safran’s HyperLink telemetry transmitters. I also researched what colleges have done for telemetry.\
+**Completed:** -\
+**Next:** Continue researching radio modules and previous work\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** Alex, Caleb\
+**Collaboration notes:** Discussed how radio connects to GSE and module fits in\
+**Parts:**
+- none
+
 ## 2026-11-23
 
 **Worked on:** Researched modules and discussed requirements and parameters with Alex\
