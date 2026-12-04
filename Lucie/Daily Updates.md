@@ -23,6 +23,18 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-03
+
+**Worked on:** Narrowed down modules based on ranges and frequencies, started comparing sensor needs to telemetry module capabilities\
+**Completed:** -\
+**Next:** Compare sensor needs to telemetry module capabilities\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** Alex, Max\
+**Collaboration notes:** Talked about chip and sensors\
+**Parts:**
+- none
+
 ## 2026-12-02
 
 **Worked on:** I researched more telemetry/radio modules such as the 100 mW SiK radio and Safran’s HyperLink telemetry transmitters. I also researched what colleges have done for telemetry.\

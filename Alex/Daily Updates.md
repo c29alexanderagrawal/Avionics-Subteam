@@ -23,6 +23,18 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-03
+
+**Worked on:** Determining prospects of using Mojave Sphinx recovery system for comp rocket. Discussed usage of two mosfet system designed by grant stec and e-match and black powder charges.\
+**Completed:** -\
+**Next:** -\
+**Blockers:** -\
+**Helped:** Peter\
+**Helped by:** Peter\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
 ## 2026-12-01
 
 **Worked on:** Created catalog for BHR batteries\
