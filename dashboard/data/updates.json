@@ -142,6 +142,32 @@
     "updatedAt": "2026-12-03T04:42:21.976738Z",
     "version": 3
   },
+  "dcx3miv75iut81yhgu83": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "844c1a3652bbd51863b080980a07e754e377abc6",
+      "committedAt": "2026-12-04T04:30:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "date": "2026-12-03",
+      "helped": [
+        "peter"
+      ],
+      "helpedBy": [
+        "peter"
+      ],
+      "member": "alex",
+      "next": "",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-04T00:03:38.059Z",
+      "workedOn": "Determining prospects of using Mojave Sphinx recovery system for comp rocket. Discussed usage of two mosfet system designed by grant stec and e-match and black powder charges."
+    },
+    "updatedAt": "2026-12-04T04:42:11.672155Z",
+    "version": 3
+  },
   "fsdv8djks7p690h4mg90": {
     "data": {
       "blockers": "",
@@ -361,6 +387,28 @@
     "updatedAt": "2026-11-20T04:42:54.440481Z",
     "version": 3
   },
+  "oldo3rt2pswvf7oyoshr": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "844c1a3652bbd51863b080980a07e754e377abc6",
+      "committedAt": "2026-12-04T04:30:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "date": "2026-12-03",
+      "helped": [],
+      "helpedBy": [],
+      "member": "peter",
+      "next": "Continue Research, focusing on the recovery system design itself",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-04T00:04:32.713Z",
+      "workedOn": "Research on Recovery System; specifically within the Mojave Sphinx Rocket."
+    },
+    "updatedAt": "2026-12-04T04:42:11.680624Z",
+    "version": 3
+  },
   "rd1zchuzndsw1utj4d8e": {
     "data": {
       "blockers": "",
@@ -406,6 +454,39 @@
       "workedOn": "Created catalog for BHR batteries"
     },
     "updatedAt": "2026-12-02T04:41:28.849795Z",
+    "version": 3
+  },
+  "u68qxujamklmm3fmtsi9": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "844c1a3652bbd51863b080980a07e754e377abc6",
+      "committedAt": "2026-12-04T04:30:00Z",
+      "completed": "Selected barometer (BMP390).",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "date": "2026-12-03",
+      "helped": [
+        "lucie"
+      ],
+      "helpedBy": [
+        "alex"
+      ],
+      "member": "max",
+      "next": "I plan to start my KiCad schematic and CubeMX layout.",
+      "parts": [
+        {
+          "part": "BMP390",
+          "qty": 2,
+          "status": "needed",
+          "subsystem": "Sensors"
+        }
+      ],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-03T23:57:40.978Z",
+      "workedOn": "I finalized the Barometer to be the BMP390. I then figured out which pins the BMI270 and BMP390 could share and which could have shared lines in preparation for the sensor suite KiCad schematic. I also discussed the mode that the IMU will be in so that she could compare specs and requirements with radios she is researching. I also discussed the chip for the flight controller we will be using  (STM32H743ZIT6) with Alex to get an idea for the future CubeMX pin assignments."
+    },
+    "updatedAt": "2026-12-04T04:42:11.687734Z",
     "version": 3
   },
   "ut0dvgzzsswpiftwyrb0": {
@@ -541,6 +622,31 @@
       "workedOn": "L1 STM32 Board"
     },
     "updatedAt": "2026-11-18T04:42:06.192703Z",
+    "version": 3
+  },
+  "xlyt7op3p301ydgn9irc": {
+    "data": {
+      "blockers": "",
+      "collabNote": "Talked about chip and sensors",
+      "commit": "844c1a3652bbd51863b080980a07e754e377abc6",
+      "committedAt": "2026-12-04T04:30:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "date": "2026-12-03",
+      "helped": [],
+      "helpedBy": [
+        "alex",
+        "max"
+      ],
+      "member": "lucie",
+      "next": "Compare sensor needs to telemetry module capabilities",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-04T00:03:33.257Z",
+      "workedOn": "Narrowed down modules based on ranges and frequencies, started comparing sensor needs to telemetry module capabilities"
+    },
+    "updatedAt": "2026-12-04T04:42:11.694521Z",
     "version": 3
   },
   "yqwn7wkflpc50sy0vuiy": {
