@@ -6,9 +6,8 @@
 
 ## 1. Scope
 
-In a few sentences, describe what this subsystem is responsible for and what it is not. Name anything that might overlap with another subsystem.
+Recovering the Rocket: Circuit within avionics board to blow black powder charges at the correct altitude and deploy parachutes for a slow landing, close to the launch site
 
--
 
 ## 2. FAR-OUT requirements
 
