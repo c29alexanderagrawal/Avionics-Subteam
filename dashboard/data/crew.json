@@ -3,8 +3,8 @@
     "data": {
       "accomplishments": [
         {
-          "month": "2026-11",
-          "text": "Revised the FAR-OUT competition requirements for the whole avionics package and broke them out into per-subsystem requirements."
+          "month": "2026-12",
+          "text": "Revised the FAR-OUT competition requirements for the whole avionics package, broke them out per subsystem, and published them to each subsystem's requirements.md in the GitHub repo."
         },
         {
           "month": "2026-11",
@@ -27,20 +27,16 @@
           "text": "Published the Starter Flight Computer parts list and Lessons 1–3 for the new-member practice board."
         }
       ],
-      "consolidatedAt": "2026-12-04T04:45:00Z",
-      "focus": "Evaluating the recovery system for the FAR-OUT competition rocket while cataloging the club's batteries and running the Mission Control dashboard. On Dec 3 he looked at whether the Mojave Sphinx recovery system could be reused on the comp rocket, discussing with Peter a two-MOSFET firing circuit designed by Grant Stec along with e-matches and black powder charges. The same day he went over the STM32H743ZIT6 flight controller chip with Max to plan future CubeMX pin assignments and talked through the chip and sensors with Lucie for her telemetry comparison. On Dec 1 he created a catalog of BHR batteries for Aiden and Nathan to extend.",
+      "consolidatedAt": "2026-12-08T04:41:30Z",
+      "focus": "Turning the FAR-OUT competition rules into per-subsystem avionics requirements and starting the telemetry radio trade study for the comp rocket. On Dec 7 he added the avionics-related FAR-OUT requirements to each subsystem's requirements.md in the GitHub repo (including power/arming and actuator valve and tank requirements, plus a general requirements file) and looked into the feasibility of the XBee Pro and RFD900x radio telemetry modules; next is a comparison table of RFD900x, XBee Pro, LoRa and other candidates to pick a radio. On Dec 3 he evaluated reusing the Mojave Sphinx recovery system on the comp rocket with Peter, covering Grant Stec's two-MOSFET firing circuit with e-matches and black powder charges.",
       "latest": {
         "blockers": "",
         "collabNote": "",
-        "date": "2026-12-03",
-        "helped": [
-          "peter"
-        ],
-        "helpedBy": [
-          "peter"
-        ],
-        "next": "",
-        "workedOn": "Determining prospects of using Mojave Sphinx recovery system for comp rocket. Discussed usage of two mosfet system designed by grant stec and e-match and black powder charges."
+        "date": "2026-12-07",
+        "helped": [],
+        "helpedBy": [],
+        "next": "Need to make a comparison table for RFD900x, XBee Pro, and LoRa and potential other modules to decide which ones make the most sense.",
+        "workedOn": "Added the Far-Out requirements relating to avionics to the github repo in respective sub-systems requirements.md's. Looked into feasibility of XBee Pro and RFD900x radio telemetry modules."
       },
       "name": "Alex",
       "parts": [],
@@ -82,6 +78,10 @@
       ],
       "recentUpdates": [
         {
+          "date": "2026-12-07",
+          "workedOn": "Added the Far-Out requirements relating to avionics to the github repo in respective sub-systems requirements.md's. Looked into feasibility of XBee Pro and RFD900x radio telemetry modules."
+        },
+        {
           "date": "2026-12-03",
           "workedOn": "Determining prospects of using Mojave Sphinx recovery system for comp rocket. Discussed usage of two mosfet system designed by grant stec and e-match and black powder charges."
         },
@@ -108,10 +108,6 @@
         {
           "date": "2026-11-16",
           "workedOn": "Discussed controls requirements with Nathan Aldridge and Caleb."
-        },
-        {
-          "date": "2026-11-13",
-          "workedOn": "- Tested Mission update with Kaleb Abeye"
         }
       ],
       "role": "Primary flight computer",
@@ -176,11 +172,11 @@
         ],
         "summary": "Worked with Lucie on radio requirements, GSE integration and her tooling setup, with Max on the STM32H743 flight controller and sensors, and with Peter on pyro and the Mojave Sphinx recovery system. Also worked with Caleb, Peter, Dean Dezel and Nathan Aldridge on airbrakes sensing and controls requirements."
       },
-      "updatedAt": "2026-12-04T00:03:38.059Z",
+      "updatedAt": "2026-12-07T23:47:55.011Z",
       "workingOn": []
     },
-    "updatedAt": "2026-12-04T04:42:05.988838Z",
-    "version": 14
+    "updatedAt": "2026-12-08T04:41:14.144195Z",
+    "version": 15
   },
   "caleb": {
     "data": {

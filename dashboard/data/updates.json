@@ -565,6 +565,28 @@
     "updatedAt": "2026-12-03T04:42:21.983597Z",
     "version": 3
   },
+  "wa84piy61u6i20okkg37": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "763bf5b98ebfa9fc58a902865b9c34efe172a865",
+      "committedAt": "2026-12-08T00:00:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-08T04:41:40Z",
+      "date": "2026-12-07",
+      "helped": [],
+      "helpedBy": [],
+      "member": "alex",
+      "next": "Need to make a comparison table for RFD900x, XBee Pro, and LoRa and potential other modules to decide which ones make the most sense.",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-07T23:47:55.011Z",
+      "workedOn": "Added the Far-Out requirements relating to avionics to the github repo in respective sub-systems requirements.md's. Looked into feasibility of XBee Pro and RFD900x radio telemetry modules."
+    },
+    "updatedAt": "2026-12-08T04:41:17.1898Z",
+    "version": 3
+  },
   "wgo21lguxxqoavrjo3k7": {
     "data": {
       "blockers": "",
