@@ -120,6 +120,54 @@
     "updatedAt": "2026-11-13T05:37:12.257053Z",
     "version": 4
   },
+  "cw37n6bt9e0n8k238jpy": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "eb36179d5424c8425c51b019126f36ab263214fa",
+      "committedAt": "2026-12-03T04:41:35Z",
+      "completed": "Starting to learn more about specific components and different options",
+      "consolidatedAt": "2026-12-03T04:43:00Z",
+      "date": "2026-12-02",
+      "helped": [],
+      "helpedBy": [],
+      "member": "peter",
+      "next": "Continue Research",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-02T19:55:44.674Z",
+      "workedOn": "Did lots more research on Pyrotechnic System"
+    },
+    "updatedAt": "2026-12-03T04:42:21.976738Z",
+    "version": 3
+  },
+  "dcx3miv75iut81yhgu83": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "844c1a3652bbd51863b080980a07e754e377abc6",
+      "committedAt": "2026-12-04T04:30:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "date": "2026-12-03",
+      "helped": [
+        "peter"
+      ],
+      "helpedBy": [
+        "peter"
+      ],
+      "member": "alex",
+      "next": "",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-04T00:03:38.059Z",
+      "workedOn": "Determining prospects of using Mojave Sphinx recovery system for comp rocket. Discussed usage of two mosfet system designed by grant stec and e-match and black powder charges."
+    },
+    "updatedAt": "2026-12-04T04:42:11.672155Z",
+    "version": 3
+  },
   "fsdv8djks7p690h4mg90": {
     "data": {
       "blockers": "",
@@ -140,6 +188,37 @@
       "workedOn": "SCA Sheet"
     },
     "updatedAt": "2026-11-19T04:42:20.849156Z",
+    "version": 3
+  },
+  "fx5dojh88xnr9tpyyp9k": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "242d7ce56075574ef0bb9f1806180c731c938a8f",
+      "committedAt": "2026-11-24T04:41:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-11-24T04:44:00Z",
+      "date": "2026-11-23",
+      "helped": [
+        "lucie"
+      ],
+      "helpedBy": [
+        "lucie"
+      ],
+      "member": "alex",
+      "next": "Still need to push this to github and to individual sub-system folders. Need to talk to Aydan to figure out what the GSE system is going to use.",
+      "parts": [],
+      "photos": [
+        {
+          "asset": "b40094ad278855b04a56e6f2859a0b7b",
+          "path": "photos/2026-11-23-b40094ad27.jpg"
+        }
+      ],
+      "status": "consolidated",
+      "submittedAt": "2026-11-24T00:00:26.468Z",
+      "workedOn": "Revised the Far-Out requirements for the whole avionics package. Separated these out into sub-systems. Helped Lucie get Github desktop set up and Obsidian set up."
+    },
+    "updatedAt": "2026-11-24T04:42:09.004959Z",
     "version": 3
   },
   "hnyx23xefkpe60kf2yr1": {
@@ -308,6 +387,28 @@
     "updatedAt": "2026-11-20T04:42:54.440481Z",
     "version": 3
   },
+  "oldo3rt2pswvf7oyoshr": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "844c1a3652bbd51863b080980a07e754e377abc6",
+      "committedAt": "2026-12-04T04:30:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "date": "2026-12-03",
+      "helped": [],
+      "helpedBy": [],
+      "member": "peter",
+      "next": "Continue Research, focusing on the recovery system design itself",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-04T00:04:32.713Z",
+      "workedOn": "Research on Recovery System; specifically within the Mojave Sphinx Rocket."
+    },
+    "updatedAt": "2026-12-04T04:42:11.680624Z",
+    "version": 3
+  },
   "rd1zchuzndsw1utj4d8e": {
     "data": {
       "blockers": "",
@@ -331,6 +432,85 @@
       "workedOn": "Discussed controls requirements with Nathan Aldridge and Caleb."
     },
     "updatedAt": "2026-11-17T04:42:34.887734Z",
+    "version": 3
+  },
+  "s0dco9hck8cxpcfsd26b": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "0cbb4b1a198ef6710cd726be22c1a2e3f05dcb31",
+      "committedAt": "2026-12-02T04:45:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-02T04:47:00Z",
+      "date": "2026-12-01",
+      "helped": [],
+      "helpedBy": [],
+      "member": "alex",
+      "next": "Gave Aiden and Nathan add any additional batteries",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-01T23:50:29.423Z",
+      "workedOn": "Created catalog for BHR batteries"
+    },
+    "updatedAt": "2026-12-02T04:41:28.849795Z",
+    "version": 3
+  },
+  "u68qxujamklmm3fmtsi9": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "844c1a3652bbd51863b080980a07e754e377abc6",
+      "committedAt": "2026-12-04T04:30:00Z",
+      "completed": "Selected barometer (BMP390).",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "date": "2026-12-03",
+      "helped": [
+        "lucie"
+      ],
+      "helpedBy": [
+        "alex"
+      ],
+      "member": "max",
+      "next": "I plan to start my KiCad schematic and CubeMX layout.",
+      "parts": [
+        {
+          "part": "BMP390",
+          "qty": 2,
+          "status": "needed",
+          "subsystem": "Sensors"
+        }
+      ],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-03T23:57:40.978Z",
+      "workedOn": "I finalized the Barometer to be the BMP390. I then figured out which pins the BMI270 and BMP390 could share and which could have shared lines in preparation for the sensor suite KiCad schematic. I also discussed the mode that the IMU will be in so that she could compare specs and requirements with radios she is researching. I also discussed the chip for the flight controller we will be using  (STM32H743ZIT6) with Alex to get an idea for the future CubeMX pin assignments."
+    },
+    "updatedAt": "2026-12-04T04:42:11.687734Z",
+    "version": 3
+  },
+  "ut0dvgzzsswpiftwyrb0": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "242d7ce56075574ef0bb9f1806180c731c938a8f",
+      "committedAt": "2026-11-24T04:41:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-11-24T04:44:00Z",
+      "date": "2026-11-23",
+      "helped": [],
+      "helpedBy": [
+        "alex"
+      ],
+      "member": "lucie",
+      "next": "Research more modules like RFD 900x",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-11-24T00:04:32.220Z",
+      "workedOn": "Researched modules and discussed requirements and parameters with Alex"
+    },
+    "updatedAt": "2026-11-24T04:42:09.01568Z",
     "version": 3
   },
   "vk1ag9som0cg0s5fgb37": {
@@ -358,6 +538,53 @@
       "workedOn": "Added Mission Control website with Claude"
     },
     "updatedAt": "2026-11-13T05:37:12.269347Z",
+    "version": 3
+  },
+  "vurk7a0otnbds19xm058": {
+    "data": {
+      "blockers": "",
+      "collabNote": "Discussed how radio connects to GSE and module fits in",
+      "commit": "eb36179d5424c8425c51b019126f36ab263214fa",
+      "committedAt": "2026-12-03T04:41:35Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-03T04:43:00Z",
+      "date": "2026-12-02",
+      "helped": [],
+      "helpedBy": [
+        "alex",
+        "caleb"
+      ],
+      "member": "lucie",
+      "next": "Continue researching radio modules and previous work",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-03T00:00:44.467Z",
+      "workedOn": "I researched more telemetry/radio modules such as the 100 mW SiK radio and Safran’s HyperLink telemetry transmitters. I also researched what colleges have done for telemetry."
+    },
+    "updatedAt": "2026-12-03T04:42:21.983597Z",
+    "version": 3
+  },
+  "wa84piy61u6i20okkg37": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "763bf5b98ebfa9fc58a902865b9c34efe172a865",
+      "committedAt": "2026-12-08T00:00:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-08T04:41:40Z",
+      "date": "2026-12-07",
+      "helped": [],
+      "helpedBy": [],
+      "member": "alex",
+      "next": "Need to make a comparison table for RFD900x, XBee Pro, and LoRa and potential other modules to decide which ones make the most sense.",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-07T23:47:55.011Z",
+      "workedOn": "Added the Far-Out requirements relating to avionics to the github repo in respective sub-systems requirements.md's. Looked into feasibility of XBee Pro and RFD900x radio telemetry modules."
+    },
+    "updatedAt": "2026-12-08T04:41:17.1898Z",
     "version": 3
   },
   "wgo21lguxxqoavrjo3k7": {
@@ -417,6 +644,31 @@
       "workedOn": "L1 STM32 Board"
     },
     "updatedAt": "2026-11-18T04:42:06.192703Z",
+    "version": 3
+  },
+  "xlyt7op3p301ydgn9irc": {
+    "data": {
+      "blockers": "",
+      "collabNote": "Talked about chip and sensors",
+      "commit": "844c1a3652bbd51863b080980a07e754e377abc6",
+      "committedAt": "2026-12-04T04:30:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "date": "2026-12-03",
+      "helped": [],
+      "helpedBy": [
+        "alex",
+        "max"
+      ],
+      "member": "lucie",
+      "next": "Compare sensor needs to telemetry module capabilities",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-04T00:03:33.257Z",
+      "workedOn": "Narrowed down modules based on ranges and frequencies, started comparing sensor needs to telemetry module capabilities"
+    },
+    "updatedAt": "2026-12-04T04:42:11.694521Z",
     "version": 3
   },
   "yqwn7wkflpc50sy0vuiy": {

@@ -3,6 +3,10 @@
     "data": {
       "accomplishments": [
         {
+          "month": "2026-12",
+          "text": "Revised the FAR-OUT competition requirements for the whole avionics package, broke them out per subsystem, and published them to each subsystem's requirements.md in the GitHub repo."
+        },
+        {
           "month": "2026-11",
           "text": "Launched the Mission Control dashboard with a nightly scheduled sync that moves daily updates from the form queue to GitHub, summarizes them onto member pages, and now also logs each update to the club-wide technical log Google Sheet."
         },
@@ -23,26 +27,27 @@
           "text": "Published the Starter Flight Computer parts list and Lessons 1–3 for the new-member practice board."
         }
       ],
-      "consolidatedAt": "2026-11-20T04:44:00Z",
-      "focus": "Scoping the primary flight computer's chip selection and pyro approach while extending the Mission Control dashboard. On Nov 19 he looked up metrics for evaluating candidate flight computer chips and went over BPS.space pyro setups with Max and Peter. On Nov 18 he added a step so dashboard daily updates are pushed automatically into Aydan's club-wide technical log Google Sheet, with the next step being to confirm it runs on the nightly schedule. The same day he discussed airbrakes sensing with Peter, Caleb and Dean Dezel, focusing on which sensors are needed for realistic simulations.",
+      "consolidatedAt": "2026-12-08T04:41:30Z",
+      "focus": "Turning the FAR-OUT competition rules into per-subsystem avionics requirements and starting the telemetry radio trade study for the comp rocket. On Dec 7 he added the avionics-related FAR-OUT requirements to each subsystem's requirements.md in the GitHub repo (including power/arming and actuator valve and tank requirements, plus a general requirements file) and looked into the feasibility of the XBee Pro and RFD900x radio telemetry modules; next is a comparison table of RFD900x, XBee Pro, LoRa and other candidates to pick a radio. On Dec 3 he evaluated reusing the Mojave Sphinx recovery system on the comp rocket with Peter, covering Grant Stec's two-MOSFET firing circuit with e-matches and black powder charges.",
       "latest": {
         "blockers": "",
         "collabNote": "",
-        "date": "2026-11-19",
-        "helped": [
-          "max",
-          "peter"
-        ],
-        "helpedBy": [
-          "max",
-          "peter"
-        ],
-        "next": "",
-        "workedOn": "Looking up metrics to evaluate chips. Discussed pyro setups from BPS space."
+        "date": "2026-12-07",
+        "helped": [],
+        "helpedBy": [],
+        "next": "Need to make a comparison table for RFD900x, XBee Pro, and LoRa and potential other modules to decide which ones make the most sense.",
+        "workedOn": "Added the Far-Out requirements relating to avionics to the github repo in respective sub-systems requirements.md's. Looked into feasibility of XBee Pro and RFD900x radio telemetry modules."
       },
       "name": "Alex",
       "parts": [],
       "photos": [
+        {
+          "addedAt": "2026-11-24T00:00:26.468Z",
+          "asset": "b40094ad278855b04a56e6f2859a0b7b",
+          "caption": "Revised the Far-Out requirements for the whole avionics package. Separated these out into sub-systems. Helped Lucie get Github desktop set up and Obsidian set up.",
+          "date": "2026-11-23",
+          "path": "photos/2026-11-23-b40094ad27.jpg"
+        },
         {
           "addedAt": "2026-11-18T18:44:23.156Z",
           "asset": "247f4b377c0ea631f7faabb1c6c52b29",
@@ -73,6 +78,22 @@
       ],
       "recentUpdates": [
         {
+          "date": "2026-12-07",
+          "workedOn": "Added the Far-Out requirements relating to avionics to the github repo in respective sub-systems requirements.md's. Looked into feasibility of XBee Pro and RFD900x radio telemetry modules."
+        },
+        {
+          "date": "2026-12-03",
+          "workedOn": "Determining prospects of using Mojave Sphinx recovery system for comp rocket. Discussed usage of two mosfet system designed by grant stec and e-match and black powder charges."
+        },
+        {
+          "date": "2026-12-01",
+          "workedOn": "Created catalog for BHR batteries"
+        },
+        {
+          "date": "2026-11-23",
+          "workedOn": "Revised the Far-Out requirements for the whole avionics package. Separated these out into sub-systems. Helped Lucie get Github desktop set up and Obsidian set up."
+        },
+        {
           "date": "2026-11-19",
           "workedOn": "Looking up metrics to evaluate chips. Discussed pyro setups from BPS space."
         },
@@ -87,22 +108,6 @@
         {
           "date": "2026-11-16",
           "workedOn": "Discussed controls requirements with Nathan Aldridge and Caleb."
-        },
-        {
-          "date": "2026-11-13",
-          "workedOn": "- Tested Mission update with Kaleb Abeye"
-        },
-        {
-          "date": "2026-11-12",
-          "workedOn": "Added schedules to Mission Control Dashboard"
-        },
-        {
-          "date": "2026-11-12",
-          "workedOn": "Added Mission Control website with Claude"
-        },
-        {
-          "date": "2026-11-12",
-          "workedOn": "I read some articles about how rocketry teams are run in other universities."
         }
       ],
       "role": "Primary flight computer",
@@ -131,12 +136,30 @@
         ],
         "helped": [
           {
-            "count": 2,
-            "member": "caleb"
+            "count": 5,
+            "member": "lucie"
+          },
+          {
+            "count": 3,
+            "member": "peter"
           },
           {
             "count": 2,
+            "member": "max"
+          },
+          {
+            "count": 2,
+            "member": "caleb"
+          }
+        ],
+        "helpedBy": [
+          {
+            "count": 3,
             "member": "peter"
+          },
+          {
+            "count": 1,
+            "member": "caleb"
           },
           {
             "count": 1,
@@ -147,27 +170,13 @@
             "member": "max"
           }
         ],
-        "helpedBy": [
-          {
-            "count": 2,
-            "member": "peter"
-          },
-          {
-            "count": 1,
-            "member": "caleb"
-          },
-          {
-            "count": 1,
-            "member": "max"
-          }
-        ],
-        "summary": "Worked with Max and Peter on chip evaluation and pyro setups, with Caleb and Peter on airbrakes sensing (with Dean Dezel) and with Caleb and Nathan Aldridge on controls requirements; also reviewed Lucie's starter-board USB design."
+        "summary": "Worked with Lucie on radio requirements, GSE integration and her tooling setup, with Max on the STM32H743 flight controller and sensors, and with Peter on pyro and the Mojave Sphinx recovery system. Also worked with Caleb, Peter, Dean Dezel and Nathan Aldridge on airbrakes sensing and controls requirements."
       },
-      "updatedAt": "2026-11-20T00:01:57.945Z",
+      "updatedAt": "2026-12-07T23:47:55.011Z",
       "workingOn": []
     },
-    "updatedAt": "2026-11-20T04:42:45.336301Z",
-    "version": 10
+    "updatedAt": "2026-12-08T04:41:14.144195Z",
+    "version": 15
   },
   "caleb": {
     "data": {
@@ -192,6 +201,10 @@
           {
             "count": 1,
             "member": "max"
+          },
+          {
+            "count": 1,
+            "member": "lucie"
           }
         ],
         "helpedBy": [
@@ -204,13 +217,13 @@
             "member": "max"
           }
         ],
-        "summary": "Worked with Alex on controls requirements (with Nathan Aldridge) and airbrakes sensing and simulation with Peter and Dean Dezel, and with Max on IMU configuration."
+        "summary": "Worked with Alex on controls requirements (with Nathan Aldridge) and airbrakes sensing and simulation with Peter and Dean Dezel, with Max on IMU configuration, and with Lucie and Alex on how the radio connects to GSE."
       },
       "updatedAt": null,
       "workingOn": []
     },
-    "updatedAt": "2026-11-19T17:14:03.051022Z",
-    "version": 5
+    "updatedAt": "2026-12-03T04:42:16.881354Z",
+    "version": 6
   },
   "lucie": {
     "data": {
@@ -220,16 +233,19 @@
           "text": "Wired the starter board's USB subsystem (receptacle, headers and ESD protection) into the KiCad schematic, moving to a smaller USB receptacle after review."
         }
       ],
-      "consolidatedAt": "2026-11-19T04:43:00Z",
-      "focus": "Building the starter flight computer board in KiCad, now moving from the USB section to the voltage regulator. On Nov 16 she wired the USB receptacle, headers and USB ESD protection, switching to a smaller receptacle after Alex's review. On Nov 18 she rebuilt the starter board, continued work on the regulator circuit, and researched the competition requirements and candidate modules. Next she is comparing more modules.",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "focus": "Selecting a radio telemetry module for the FAR-OUT rocket. On Dec 3 she narrowed the candidate modules by range and frequency and started comparing the sensor suite's data needs against each module's telemetry capabilities, after talking through the flight controller chip and sensors (including the IMU's operating mode) with Alex and Max. On Dec 2 she surveyed more options, including a 100 mW SiK radio and Safran's HyperLink telemetry transmitters, and looked at what other college teams have flown. Next she is matching sensor requirements to module capabilities.",
       "latest": {
         "blockers": "",
-        "collabNote": "",
-        "date": "2026-11-18",
+        "collabNote": "Talked about chip and sensors",
+        "date": "2026-12-03",
         "helped": [],
-        "helpedBy": [],
-        "next": "Research more modules to compare",
-        "workedOn": "Rebuilt starter board and continued work on regulator. Researched competition requirements and modules."
+        "helpedBy": [
+          "alex",
+          "max"
+        ],
+        "next": "Compare sensor needs to telemetry module capabilities",
+        "workedOn": "Narrowed down modules based on ranges and frequencies, started comparing sensor needs to telemetry module capabilities"
       },
       "name": "Lucie",
       "parts": [],
@@ -251,6 +267,18 @@
       ],
       "recentUpdates": [
         {
+          "date": "2026-12-03",
+          "workedOn": "Narrowed down modules based on ranges and frequencies, started comparing sensor needs to telemetry module capabilities"
+        },
+        {
+          "date": "2026-12-02",
+          "workedOn": "I researched more telemetry/radio modules such as the 100 mW SiK radio and Safran’s HyperLink telemetry transmitters. I also researched what colleges have done for telemetry."
+        },
+        {
+          "date": "2026-11-23",
+          "workedOn": "Researched modules and discussed requirements and parameters with Alex"
+        },
+        {
           "date": "2026-11-18",
           "workedOn": "Rebuilt starter board and continued work on regulator. Researched competition requirements and modules."
         },
@@ -262,46 +290,65 @@
       "role": "Radio",
       "teamwork": {
         "external": [],
-        "helped": [],
-        "helpedBy": [
+        "helped": [
           {
             "count": 1,
             "member": "alex"
           }
         ],
-        "summary": "Worked with Alex on the starter board's USB section; his review of her KiCad drawing led to a smaller USB receptacle."
+        "helpedBy": [
+          {
+            "count": 5,
+            "member": "alex"
+          },
+          {
+            "count": 1,
+            "member": "caleb"
+          },
+          {
+            "count": 1,
+            "member": "max"
+          }
+        ],
+        "summary": "Worked with Alex and Max on the flight controller chip and sensor needs for telemetry, and with Alex and Caleb on how the radio connects to GSE. Earlier worked with Alex on radio requirements, her GitHub/Obsidian setup and the starter board's USB section."
       },
-      "updatedAt": "2026-11-18T23:54:46.000Z",
+      "updatedAt": "2026-12-04T00:03:33.257Z",
       "workingOn": []
     },
-    "updatedAt": "2026-11-19T04:42:10.627075Z",
-    "version": 4
+    "updatedAt": "2026-12-04T04:42:05.995048Z",
+    "version": 7
   },
   "max": {
     "data": {
       "accomplishments": [
         {
-          "month": "2026-11",
-          "text": "Selected the BMI270 as the team's IMU after reviewing its circuitry and pin layout against Caleb's configuration needs."
+          "month": "2026-12",
+          "text": "Selected the sensor suite's IMU (BMI270, after reviewing its circuitry and pin layout against Caleb's needs) and barometer (BMP390), and mapped which pins and lines the two can share for the KiCad schematic."
         }
       ],
-      "consolidatedAt": "2026-11-20T04:44:00Z",
-      "focus": "Selecting parts for the avionics sensor suite and preparing its KiCad schematic. On Nov 19 he worked through the competition rule specifications for the scoring-data sensors and researched candidate barometers. On Nov 18 he met with Caleb on IMU configuration needs and timelines, then settled on the BMI270 as the team's IMU (two units) after reviewing its support circuitry and pin layout. Next he will finalize the barometer, pick a magnetometer, lay out the sensor-suite pin assignments and start the KiCad schematic.",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "focus": "Designing the sensor suite for the FAR-OUT flight computer. On Dec 3 he finalized the BMP390 as the barometer (two units) alongside the BMI270 IMU and worked out which pins and lines the two sensors can share ahead of the sensor-suite KiCad schematic. He discussed the IMU's operating mode with Lucie so she can check it against her radio candidates, and went over the STM32H743ZIT6 flight controller with Alex to prepare for CubeMX pin assignments. Next he will start the KiCad schematic and CubeMX layout.",
       "latest": {
-        "blockers": "My own expertise :'(.",
+        "blockers": "",
         "collabNote": "",
-        "date": "2026-11-19",
+        "date": "2026-12-03",
         "helped": [
+          "lucie"
+        ],
+        "helpedBy": [
           "alex"
         ],
-        "helpedBy": [],
-        "next": "Finalize barometer and find magnometer. Configure pin layout for sensor suite. Begin kicad schematic for sensor suite.",
-        "workedOn": "Ironed out rule specifications for the scoring data sensors. Researched possible barometers."
+        "next": "I plan to start my KiCad schematic and CubeMX layout.",
+        "workedOn": "I finalized the Barometer to be the BMP390. I then figured out which pins the BMI270 and BMP390 could share and which could have shared lines in preparation for the sensor suite KiCad schematic. I also discussed the mode that the IMU will be in so that she could compare specs and requirements with radios she is researching. I also discussed the chip for the flight controller we will be using  (STM32H743ZIT6) with Alex to get an idea for the future CubeMX pin assignments."
       },
       "name": "Max",
       "parts": [],
       "photos": [],
       "recentUpdates": [
+        {
+          "date": "2026-12-03",
+          "workedOn": "I finalized the Barometer to be the BMP390. I then figured out which pins the BMI270 and BMP390 could share and which could have shared lines in preparation for the sensor suite KiCad schematic. I also discussed the mode that the IMU will be in so that she could compare specs and requirements with radios she is researching. I also discussed the chip for the flight controller we will be using  (STM32H743ZIT6) with Alex to get an idea for the future CubeMX pin assignments."
+        },
         {
           "date": "2026-11-19",
           "workedOn": "Ironed out rule specifications for the scoring data sensors. Researched possible barometers."
@@ -322,11 +369,15 @@
           {
             "count": 1,
             "member": "caleb"
+          },
+          {
+            "count": 1,
+            "member": "lucie"
           }
         ],
         "helpedBy": [
           {
-            "count": 1,
+            "count": 2,
             "member": "alex"
           },
           {
@@ -334,13 +385,13 @@
             "member": "caleb"
           }
         ],
-        "summary": "Worked with Caleb on IMU configuration and with Alex on chip evaluation and the scoring-data sensor requirements."
+        "summary": "Worked with Lucie on the IMU mode for her telemetry planning, with Alex on the STM32H743ZIT6 flight controller and scoring-data sensor requirements, and with Caleb on IMU configuration."
       },
-      "updatedAt": "2026-11-20T00:01:15.145Z",
+      "updatedAt": "2026-12-03T23:57:40.978Z",
       "workingOn": []
     },
-    "updatedAt": "2026-11-20T04:42:45.342818Z",
-    "version": 4
+    "updatedAt": "2026-12-04T04:42:06.001396Z",
+    "version": 5
   },
   "peter": {
     "data": {
@@ -350,16 +401,16 @@
           "text": "Added the SWD debug/programming header and a MOSFET-driven buzzer circuit to the L1 STM32 board schematic."
         }
       ],
-      "consolidatedAt": "2026-11-20T04:44:00Z",
-      "focus": "Starting the pyrotechnic system design for the FAR-OUT rocket after finishing key sections of the L1 STM32 board schematic. On Nov 19 he began researching pyro system approaches and went over BPS.space pyro setups with Alex, and plans to study recovery videos over the break. On Nov 17 he completed the board's 10-pin 1.27 mm SWD header (Samtec FTSH-105-01) and a buzzer circuit driving a CSS-J4B20 through an AO3400A N-MOSFET with a 10k gate pull-down and 1N4148W flyback diode; pyro circuits and footprint updates are next on that board.",
+      "consolidatedAt": "2026-12-04T04:45:00Z",
+      "focus": "Researching the recovery and pyrotechnic deployment system for the FAR-OUT rocket. On Dec 3 he researched the recovery system flown on the Mojave Sphinx rocket and, with Alex, looked at a two-MOSFET firing circuit designed by Grant Stec used with e-matches and black powder charges. On Dec 2 he did a larger round of pyro system research, comparing specific components and options. Next he is focusing on the recovery system design itself.",
       "latest": {
         "blockers": "",
         "collabNote": "",
-        "date": "2026-11-19",
+        "date": "2026-12-03",
         "helped": [],
         "helpedBy": [],
-        "next": "Watch recovery videos over break to familiarize myself",
-        "workedOn": "Began research on Pyrotechnic System for far out rocket"
+        "next": "Continue Research, focusing on the recovery system design itself",
+        "workedOn": "Research on Recovery System; specifically within the Mojave Sphinx Rocket."
       },
       "name": "Peter",
       "parts": [],
@@ -381,6 +432,14 @@
       ],
       "recentUpdates": [
         {
+          "date": "2026-12-03",
+          "workedOn": "Research on Recovery System; specifically within the Mojave Sphinx Rocket."
+        },
+        {
+          "date": "2026-12-02",
+          "workedOn": "Did lots more research on Pyrotechnic System"
+        },
+        {
           "date": "2026-11-19",
           "workedOn": "Began research on Pyrotechnic System for far out rocket"
         },
@@ -394,23 +453,23 @@
         "external": [],
         "helped": [
           {
-            "count": 2,
+            "count": 3,
             "member": "alex"
           }
         ],
         "helpedBy": [
           {
-            "count": 2,
+            "count": 3,
             "member": "alex"
           }
         ],
-        "summary": "Worked with Alex on pyro setups on Nov 19 and on airbrakes sensing and simulation with Alex, Caleb and Dean Dezel on Nov 18."
+        "summary": "Worked with Alex on the Mojave Sphinx recovery system and pyro setups, and on airbrakes sensing and simulation with Alex, Caleb and Dean Dezel."
       },
-      "updatedAt": "2026-11-19T23:59:04.770Z",
+      "updatedAt": "2026-12-04T00:04:32.713Z",
       "workingOn": []
     },
-    "updatedAt": "2026-11-20T04:42:45.349359Z",
-    "version": 5
+    "updatedAt": "2026-12-04T04:42:06.00806Z",
+    "version": 7
   },
   "zach": {
     "data": {

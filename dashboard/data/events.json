@@ -20,16 +20,5 @@
     },
     "updatedAt": "2026-11-13T02:52:17.062541Z",
     "version": 1
-  },
-  "mojave-sphinx": {
-    "data": {
-      "date": "2026-12-15",
-      "detail": "Pathfinder flight. Learn the full design, test and launch loop.",
-      "final": false,
-      "time": "08:00",
-      "title": "Launch Mojave Sphinx"
-    },
-    "updatedAt": "2026-11-13T02:52:17.053451Z",
-    "version": 1
   }
 }
