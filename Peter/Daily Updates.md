@@ -23,6 +23,30 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-03
+
+**Worked on:** Research on Recovery System; specifically within the Mojave Sphinx Rocket.\
+**Completed:** -\
+**Next:** Continue Research, focusing on the recovery system design itself\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** -\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
+## 2026-12-02
+
+**Worked on:** Did lots more research on Pyrotechnic System\
+**Completed:** Starting to learn more about specific components and different options\
+**Next:** Continue Research\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** -\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
 ## 2026-11-19
 
 **Worked on:** Began research on Pyrotechnic System for far out rocket\

@@ -23,6 +23,56 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-07
+
+**Worked on:** Added the Far-Out requirements relating to avionics to the github repo in respective sub-systems requirements.md's. Looked into feasibility of XBee Pro and RFD900x radio telemetry modules.\
+**Completed:** -\
+**Next:** Need to make a comparison table for RFD900x, XBee Pro, and LoRa and potential other modules to decide which ones make the most sense.\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** -\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
+## 2026-12-03
+
+**Worked on:** Determining prospects of using Mojave Sphinx recovery system for comp rocket. Discussed usage of two mosfet system designed by grant stec and e-match and black powder charges.\
+**Completed:** -\
+**Next:** -\
+**Blockers:** -\
+**Helped:** Peter\
+**Helped by:** Peter\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
+## 2026-12-01
+
+**Worked on:** Created catalog for BHR batteries\
+**Completed:** -\
+**Next:** Gave Aiden and Nathan add any additional batteries\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** -\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
+## 2026-11-23
+
+**Worked on:** Revised the Far-Out requirements for the whole avionics package. Separated these out into sub-systems. Helped Lucie get Github desktop set up and Obsidian set up.\
+**Completed:** -\
+**Next:** Still need to push this to github and to individual sub-system folders. Need to talk to Aydan to figure out what the GSE system is going to use.\
+**Blockers:** -\
+**Helped:** Lucie\
+**Helped by:** Lucie\
+**Collaboration notes:** -\
+**Photos:**\
+![2026-11-23 photo 1](photos/2026-11-23-b40094ad27.jpg)\
+**Parts:**
+- none
+
 ## 2026-11-19
 
 **Worked on:** Looking up metrics to evaluate chips. Discussed pyro setups from BPS space.\
