@@ -8,6 +8,7 @@
 - Documentation available? 
 - Operate within necessary bandwidth? 
 - Data rate - 
+- Other considerations? 
 
 | Pros                          | Cons                           |
 | ----------------------------- | ------------------------------ |
