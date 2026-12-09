@@ -23,6 +23,18 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-08
+
+**Worked on:** Compared XBee Pro and 900 Hp and RFD 900x, researching range and data rates\
+**Completed:** -\
+**Next:** Keep researching specs and determine which radio/telemetry module to use\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** Alex\
+**Collaboration notes:** Narrowed modules down to Xbee Pro and RFD 900x and discussed specs\
+**Parts:**
+- none
+
 ## 2026-12-03
 
 **Worked on:** Narrowed down modules based on ranges and frequencies, started comparing sensor needs to telemetry module capabilities\

@@ -23,6 +23,18 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-08
+
+**Worked on:** Discussed usage of a comparison excel sheet to determine whether it is better to use the RFD900x or the XB Pro telemetry module. Discussed how to test dual sep dual deploy system and whether to build mosfet test board now or integrate into full board later. Discussed possibilities of using the Blue Raven Altemeter to test the pyro system\
+**Completed:** -\
+**Next:** -\
+**Blockers:** -\
+**Helped:** Lucie, Peter\
+**Helped by:** -\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
 ## 2026-12-07
 
 **Worked on:** Added the Far-Out requirements relating to avionics to the github repo in respective sub-systems requirements.md's. Looked into feasibility of XBee Pro and RFD900x radio telemetry modules.\
