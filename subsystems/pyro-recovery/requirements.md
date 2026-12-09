@@ -8,7 +8,7 @@
 
 Recovering the Rocket: Circuit within avionics board to blow black powder charges at the correct altitude and deploy parachutes for a slow landing, close to the launch site
 
-Architecture: dual-separation dual-deploy, following the Half Cat Rocketry Mojave Sphinx guidebook (HCR-5100). Two boards (COTS primary + custom research flight computer), two channels each, four e-matches and four charges in total. No Tender Descenders.
+Architecture: dual-separation dual-deploy, following the Half Cat Rocketry Mojave Sphinx guidebook (HCR-5100). Two boards (a prebuilt board, still to be chosen, plus the custom research flight computer), two channels each, four e-matches and four charges in total. No Tender Descenders.
 
 ## 2. FAR-OUT requirements
 
@@ -20,7 +20,7 @@ Source: FAR-OUT 2026-27 Rules & Requirements, Rev. 2026-08-31. AV-xxx IDs, level
 |---|---|---|---|---|
 | 5.5.5 (AV-109) | No e-match may be shared between deployment devices. | Shall | HIGH | Every charge gets its own e-match; no paralleled matches across devices. |
 | 5.5.5 (AV-110) | The CO2 or black-powder ejection system fired by the COTS computer may not be shared with any other deployment device. | Shall | | The COTS altimeter's charges are dedicated to it alone. |
-| 5.6.1.2–3 (AV-111) | Fully redundant chains: separately wired altimeters to separate e-matches to separate charges or CO2 systems, per bay. | Shall | | Two independent firing chains per bay: COTS primary and research flight computer. Four charges in total. |
+| 5.6.1.2–3 (AV-111) | Fully redundant chains: separately wired altimeters to separate e-matches to separate charges or CO2 systems, per bay. | Shall | | Two independent firing chains per bay: the prebuilt board (to be chosen) and the custom research flight computer. Four charges in total. |
 | 5.6.1.3 (AV-112) | Each altimeter's drogue output goes only to the drogue bay and main output only to the main bay. | Shall | HIGH | Drogue wires exit only through the aft bulkhead and main wires only through the forward bulkhead, so a cross-wired bay is impossible by construction; verify on the checklist. |
 | 5.6.1.2.2 (AV-113) | Critical recovery release hardware (e.g. Tender Descenders) must be redundant, in series or parallel. | Shall | MED | Not applicable: this design uses no release devices. Revisit if any are added. |
 | 5.6.1.2.2–3 (AV-114) | Route and slack e-match leads to release devices and line cutters so harness loads cannot tear them out. | Should | | E-match leads are 3 ft; leave slack and strain relief at each bulkhead hole. Do not extend the leads. |
@@ -39,9 +39,9 @@ Source: FAR-OUT 2026-27 Rules & Requirements, Rev. 2026-08-31. AV-xxx IDs, level
 | 5.7.11 (AV-508) | Integrated recovery test: integrate as flown, fire stage 1 and show the bay separates, yank-test, fire stage 2, yank-test the main out. | Shall | | Full recovery test before the final progress update. |
 | 5.7.11 (AV-509) | Any flight computer not used in the integrated test must be shown separately firing the same igniter type. | Shall | | Every flight computer needs a recorded firing test with the Apogee Firewire initiator. |
 | 6.8.3 (AV-510) | Ejection testing must be done before competition. | Shall | | Ground ejection tests on the pre-competition schedule. |
-| 5.5.5 (AV-108) | The primary COTS flight computer must have a truly independent circuit: its own power supply and switching, shared with no other avionics. | Shall | | Blue Jay gets its own battery and switch; the custom board gets its own. |
+| 5.5.5 (AV-108) | The primary COTS flight computer must have a truly independent circuit: its own power supply and switching, shared with no other avionics. | Shall | | The prebuilt board gets its own battery and switch; the custom board gets its own. |
 | 5.5.6 (AV-401, AV-402) | Permitted: LiFePO4, alkaline or NiMH in metal casing, manufacturer-supplied LiPo, cylindrical metal-cased Li-ion. Prohibited: other LiPo, rectangular or plastic-cased Li-ion. | Shall | | The 7.4 V pyro rail must come from an allowed chemistry (for example 2S cylindrical metal-cased Li-ion), not a plain pouch LiPo. |
-| 5.5.3 (AV-103, AV-105, AV-107) | At least one altimeter must be a Featherweight Blue Jay or Blue Raven; research altimeters cannot be primary and should be flight-tested on a smaller rocket first; kit altimeters need extra verification. | Shall | | Blue Jay is the COTS primary; the custom board is the research secondary. |
+| 5.5.3 (AV-103, AV-105, AV-107) | At least one altimeter must be a Featherweight Blue Jay or Blue Raven; research altimeters cannot be primary and should be flight-tested on a smaller rocket first; kit altimeters need extra verification. | Shall | | Prebuilt board not chosen yet. AV-103 needs a Blue Jay or Blue Raven among the altimeters, so if the chosen backup is neither, a different pairing or a third flight computer is needed. The custom board is the research secondary and cannot be primary. |
 | 5.5.5 (AV-405) | Secure wiring and switches so they cannot pull out or toggle off under boost and deployment loads. | Shall | | Locking connectors, ferrules, strain relief, and switches that stay armed in flight. |
 | 4.4.2 (AV-501, AV-502) | Submit schematics of every custom PCB and of the rocket's recovery control wiring. | Shall | | The pyro schematic is a required deliverable; keep it clean and reviewable. |
 | 5.7 (AV-506) | Any new system not covered by the rules must be tested to prove it works and is safe. | Shall | | Applies to the custom pyro board. |
@@ -58,11 +58,11 @@ Source: FAR-OUT 2026-27 Rules & Requirements, Rev. 2026-08-31. AV-xxx IDs, level
 
 3. **Aurora board.** DECIDED: use the Aurora pyro stage as the base and modify it instead of redesigning it. The design is a high-side P-FET driven by a low-side N-FET with gate pull-downs and pull-ups, which is a sound structure. Planned changes: an arming stage in the 7.4 V pyro path with a physical switch (AV-120), room for wireless arming in series (AV-121), reverse-polarity protection, better continuity sensing (limited to the e-match's 40 mA test current), locking connectors, and a firmware fire-pulse limit with "backups always fire" (AV-309). OPEN: whether boards are already fabricated, whether the pyro rail is separate from the logic supply, and the full schematic and board size.
 
-4. **E-matches and channels.** DECIDED: four e-matches and four charges, two channels per board. Board A fires drogue charge A and main charge A; board B fires drogue charge B and main charge B. One channel drives one e-match, which fires one charge, and no e-match is shared (AV-109, AV-111). E-match: Apogee Firewire initiator (P/N 89868): 3 ft leads, max no-fire 300 mA, min all-fire 600 mA, recommended 1 A, max test current 40 mA. OPEN: confirm the Blue Jay has a drogue and a main output.
+4. **E-matches and channels.** DECIDED: four e-matches and four charges, two channels per board. Board A fires drogue charge A and main charge A; board B fires drogue charge B and main charge B. One channel drives one e-match, which fires one charge, and no e-match is shared (AV-109, AV-111). E-match: Apogee Firewire initiator (P/N 89868): 3 ft leads, max no-fire 300 mA, min all-fire 600 mA, recommended 1 A, max test current 40 mA. OPEN: the prebuilt backup board is not chosen yet; it needs separate drogue and main outputs that can fire this e-match.
 
 5. **Ignitor placement.** DECIDED, per the Sphinx guidebook's avionics bay wiring diagram: one e-match in each charge cup. Main charges sit on the bay's forward bulkhead, in the upper tube below the main chute. Drogue charges sit on the bay's aft bulkhead, in the lower tube above the tank bulkhead. Wires pass through the bulkhead wire-exit holes. Gas pressure separates the sections: the main charge shears the 4 nylon shear screws that hold the upper tube, and the drogue charge pushes the bay out of the lower tube. OPEN: charge sizes (ground test), confirmation of where charges mount, and how the lower tube is retained.
 
-6. **Demo apparatus.** OPEN, proposed: a bench rig with a board, its own battery, the physical arming switch, and an e-match in a charge cup or test fixture, with continuity read-out and a recorded firing test. This supports AV-507 and AV-509.
+6. **Demo apparatus.** OPEN, proposed: a bench rig with a board, its own battery, the physical arming switch, and an e-match in a charge cup or test fixture, with continuity read-out and a recorded firing test. This supports AV-507 and AV-509. Once the prebuilt board is chosen, ground-test its pyro outputs with this rig while the custom board is still being finished.
 
 7. **Descent rates and main altitude.** Target altitude 15,000 ft. DECIDED: drogue descent must be 50 to 150 ft/s (AV-115). The main opens below 5,000 ft AGL (one third of target) and above 1,000 ft AGL, and must be under 25 ft/s somewhere in that band (AV-116). Preliminary estimate (assumes 28 to 36 lb at recovery, the stock 36" drogue, standard air density, drag coefficients of 0.7 to 0.8): drogue descent about 70 to 100 ft/s, inside the limits. The stock 7.2 ft hex main probably gives about 27 to 34 ft/s, which is above 25 ft/s, so plan on a larger main (roughly 8 to 10 ft equivalent round diameter). OPEN: recovery mass, launch site elevation, final main size, and the exact main-deploy altitude within 1,000 to 5,000 ft AGL.
 
@@ -71,9 +71,9 @@ Source: FAR-OUT 2026-27 Rules & Requirements, Rev. 2026-08-31. AV-xxx IDs, level
 - Vehicle mass at recovery, airframe diameter and length (confirm the stock 4 in Sphinx airframe)
 - Launch rail height, and what counts as "reachable" for arming switches
 - Launch site elevation
-- Battery cells for the 7.4 V rail (allowed chemistry) and the Blue Jay's supplied battery
+- Battery cells for the 7.4 V rail (allowed chemistry) and the prebuilt board's battery
 - Whether Aurora boards are already fabricated; pyro rail separate from logic; full schematic and board size
-- Whether the Blue Jay has enough pyro outputs; space for two boards on the 2.25 in by 6 in sled
+- Which prebuilt board is chosen, its pyro outputs, voltage and firing current, and whether it meets AV-103; space for two boards on the 2.25 in by 6 in sled
 - Safety officer and pyro reviewer; charge-test location
 
 ## 4. Objectives
@@ -98,14 +98,14 @@ Source: FAR-OUT 2026-27 Rules & Requirements, Rev. 2026-08-31. AV-xxx IDs, level
 | Charges and e-matches | Pyro / safety officer | Charge sizes; Apogee Firewire e-matches in cups at the bulkheads; wire exit through bulkhead holes | Charge sizing by ground test |
 | Power | Power / avionics | Separate battery per flight computer (AV-108); 7.4 V pyro rail from an allowed chemistry (AV-401/402); arming switch in series with pyro power | Battery decision open |
 | Arming and pad procedures | GSE / launch operations | Physical switches (AV-120), wireless arming if required (AV-121), arm before igniters connected (AV-119), under 10 minutes (AV-124) | Depends on rail height |
-| Flight computers | Avionics | COTS Blue Jay as primary; custom board as research secondary; each has two outputs (drogue, main) | Confirm Blue Jay outputs |
+| Flight computers | Avionics | Prebuilt board (to be chosen) plus the custom research secondary; each needs two outputs (drogue, main) | Prebuilt board not chosen; check AV-103 |
 | Launch detect and propulsion | Propulsion | No-ignition cold-gas blowdown check (AV-125); minimum altitude for launch detection | Open |
 | Tracking | Avionics / GPS | GPS in each separately recovered section (AV-202); dual-sep leaves pieces tethered | Ask FAR-OUT whether the tethered assembly counts as one section |
 | Submissions and tests | Competition | Schematics (AV-501/502); firing tests (AV-507, 509); integrated recovery test (AV-508); ejection test (AV-510) | Schedule open |
 
 ## 6. Prior art and notes
 
-Chosen reference: Half Cat Rocketry Mojave Sphinx guidebook (HCR-5100). Dual-sep dual-deploy with two Eggtimer Quark altimeters on a plywood sled, separate 9 V batteries, twist-and-tape power switches through the switch band, a 36 in drogue and a 7.2 ft hex main, 24 ft nylon harnesses, and 4 nylon shear screws on the upper tube. Our changes: Blue Jay replaces one Quark, the custom board replaces the other, and the batteries are replaced by an allowed 7.4 V pack for the custom board.
+Chosen reference: Half Cat Rocketry Mojave Sphinx guidebook (HCR-5100). Dual-sep dual-deploy with two Eggtimer Quark altimeters on a plywood sled, separate 9 V batteries, twist-and-tape power switches through the switch band, a 36 in drogue and a 7.2 ft hex main, 24 ft nylon harnesses, and 4 nylon shear screws on the upper tube. Our changes: a prebuilt board (to be chosen) replaces one Quark, the custom board replaces the other, and the batteries are replaced by an allowed 7.4 V pack for the custom board.
 
 BPS Space Lumineer: Single Sep Dual Deploy (Drogue + Main Chute w/ Tender Descenders). Not used: AV-113 would require redundant release devices.
 
