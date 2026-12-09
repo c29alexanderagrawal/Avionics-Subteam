@@ -99,6 +99,31 @@
     "updatedAt": "2026-11-20T04:42:54.433698Z",
     "version": 3
   },
+  "7wepcnf0y1nhhi51rx87": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "9f6460385d8160d46c274304a77c9613b3dea158",
+      "committedAt": "2026-12-09T03:00:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-09T04:41:25Z",
+      "date": "2026-12-08",
+      "helped": [
+        "lucie",
+        "peter"
+      ],
+      "helpedBy": [],
+      "member": "alex",
+      "next": "",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-08T23:59:33.490Z",
+      "workedOn": "Discussed usage of a comparison excel sheet to determine whether it is better to use the RFD900x or the XB Pro telemetry module. Discussed how to test dual sep dual deploy system and whether to build mosfet test board now or integrate into full board later. Discussed possibilities of using the Blue Raven Altemeter to test the pyro system"
+    },
+    "updatedAt": "2026-12-09T04:41:51.071263Z",
+    "version": 3
+  },
   "7xhdmx4odjn5bcgm8l8e": {
     "data": {
       "blockers": "NA",
@@ -385,6 +410,30 @@
       "workedOn": "Looking up metrics to evaluate chips. Discussed pyro setups from BPS space."
     },
     "updatedAt": "2026-11-20T04:42:54.440481Z",
+    "version": 3
+  },
+  "o534di9zhsh9kkagea53": {
+    "data": {
+      "blockers": "",
+      "collabNote": "Narrowed modules down to Xbee Pro and RFD 900x and discussed specs",
+      "commit": "9f6460385d8160d46c274304a77c9613b3dea158",
+      "committedAt": "2026-12-09T03:00:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-09T04:41:25Z",
+      "date": "2026-12-08",
+      "helped": [],
+      "helpedBy": [
+        "alex"
+      ],
+      "member": "lucie",
+      "next": "Keep researching specs and determine which radio/telemetry module to use",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-09T00:04:02.902Z",
+      "workedOn": "Compared XBee Pro and 900 Hp and RFD 900x, researching range and data rates"
+    },
+    "updatedAt": "2026-12-09T04:41:51.079138Z",
     "version": 3
   },
   "oldo3rt2pswvf7oyoshr": {
