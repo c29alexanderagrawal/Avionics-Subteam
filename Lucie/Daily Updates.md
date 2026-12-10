@@ -23,6 +23,18 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-09
+
+**Worked on:** Researched Xbee modules and specs, pros and cons, looked into how XCTU works\
+**Completed:** Decided on Xbee module\
+**Next:** Learn more about XCTU and Xbee Studio\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** Alex\
+**Collaboration notes:** Decided on Xbee and discussed modules. Also talked to Nikos from GSE about xbee\
+**Parts:**
+- none
+
 ## 2026-12-08
 
 **Worked on:** Compared XBee Pro and 900 Hp and RFD 900x, researching range and data rates\

@@ -23,6 +23,18 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-09
+
+**Worked on:** Researched XB Pro HPX900 compared with XBee Pro HP900. Created documentation files for sensors and telemetry sub-systems. Spoke with Nikos about potentially using the XBee system for telemetry between the rocket and the GSE.\
+**Completed:** -\
+**Next:** -\
+**Blockers:** -\
+**Helped:** Lucie, Max\
+**Helped by:** -\
+**Collaboration notes:** -\
+**Parts:**
+- none
+
 ## 2026-12-08
 
 **Worked on:** Discussed usage of a comparison excel sheet to determine whether it is better to use the RFD900x or the XB Pro telemetry module. Discussed how to test dual sep dual deploy system and whether to build mosfet test board now or integrate into full board later. Discussed possibilities of using the Blue Raven Altemeter to test the pyro system\

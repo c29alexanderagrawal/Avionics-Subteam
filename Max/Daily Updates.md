@@ -23,6 +23,20 @@ Copy this block, paste it under **Log**, and fill it in:
 
 <!-- Newest entry goes directly below this line. -->
 
+## 2026-12-09
+
+**Worked on:** I configured and constructed the pin layout for my barometer and IMU on our CPU in CubeMX. I began the KiCad schematic of the sensor suite.\
+**Completed:** CubeMX pin layout for sensors.\
+**Next:** Finish KiCad schematic.\
+**Blockers:** -\
+**Helped:** -\
+**Helped by:** Alex\
+**Collaboration notes:** -\
+**Photos:**\
+![2026-12-09 photo 1](photos/2026-12-09-a39d9113ae.jpg)\
+**Parts:**
+- none
+
 ## 2026-12-03
 
 **Worked on:** I finalized the Barometer to be the BMP390. I then figured out which pins the BMI270 and BMP390 could share and which could have shared lines in preparation for the sensor suite KiCad schematic. I also discussed the mode that the IMU will be in so that she could compare specs and requirements with radios she is researching. I also discussed the chip for the flight controller we will be using  (STM32H743ZIT6) with Alex to get an idea for the future CubeMX pin assignments.\
