@@ -28,6 +28,9 @@ Potential Problems:
 
 ## RFD900x
 
-| Pros | Cons  |
-| ---- | ----- |
-|      |       |
+| Pros                    | Cons                                                    |
+| ----------------------- | ------------------------------------------------------- |
+| Diversity antenna       | More expensive                                          |
+| Higher Max RF data rate | Draws more power                                        |
+|                         | More documentation- used by many college rocketry teams |
+|                         | Runs on 5V rail - Would need an added voltage regulator |

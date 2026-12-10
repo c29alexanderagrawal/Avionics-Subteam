@@ -13,20 +13,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "subsystems/radio-telemetry/requirements.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "requirements"
-            }
-          },
-          {
-            "id": "65eac45858d155da",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "subsystems/radio-telemetry/Documentation.md",
                 "mode": "source",
                 "source": false
@@ -34,23 +20,8 @@
               "icon": "lucide-file",
               "title": "Documentation"
             }
-          },
-          {
-            "id": "0276e6a55c602ba0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "subsystems/sensors/Sensors Documentation.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Sensors Documentation"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -109,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "9aaf9f244bc9067b",
@@ -214,11 +185,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "0276e6a55c602ba0",
+  "active": "c0cb2b34a8c46c23",
   "lastOpenFiles": [
-    "subsystems/radio-telemetry/Documentation.md",
-    "subsystems/sensors/Sensors Documentation.md",
     "subsystems/radio-telemetry/requirements.md",
+    "subsystems/sensors/Sensors Documentation.md",
+    "subsystems/radio-telemetry/Documentation.md",
+    "Lucie/~$Telemetry Radio Trade Study.xlsx",
+    "Lucie/Daily Updates.md",
+    "dashboard/SCHEMA.md",
+    "dashboard/README.md",
+    "subsystems/general_requirements.md",
+    "Lucie/Telemetry Radio Trade Study.xlsx",
+    "Alex/photos/2026-11-23-b40094ad27.jpg",
     "dashboard/data/desktop.ini",
     "dashboard/data/taskers.json",
     "dashboard/data/updates.json",
@@ -227,10 +205,6 @@
     "dashboard/data/events.json",
     "dashboard/data/agendas.json",
     "dashboard/data/crew.json",
-    "dashboard/data/calendar.json",
-    "dashboard/index.html",
-    "dashboard/README.md",
-    "dashboard/SCHEMA.md",
     "Peter/photos/2026-11-17-ceea4b4b80.jpg",
     "Peter/photos/2026-11-17-2f22bdff6f.jpg",
     "Lucie/photos/2026-11-18-7398d07232.jpg",
@@ -253,7 +227,6 @@
     "Peter/Daily Updates.md",
     "Max/Daily Updates.md",
     "Lucie/photos/2026-11-16-1cc8bd34e7.jpg",
-    "Lucie/Daily Updates.md",
     "Caleb/Daily Updates.md",
     "Alex/photos/2026-11-13-dcc3d9d1bc.jpg",
     "Alex/photos/2026-11-12-3662a255ce.jpg",
