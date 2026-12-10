@@ -23,6 +23,30 @@
     "updatedAt": "2026-11-20T04:42:54.426719Z",
     "version": 3
   },
+  "4jgumbh6h3q270oaupws": {
+    "data": {
+      "blockers": "",
+      "collabNote": "Decided on Xbee and discussed modules. Also talked to Nikos from GSE about xbee",
+      "commit": "0e0ff099f47a34dd589a2050f5a568ea8a96b5bf",
+      "committedAt": "2026-12-10T04:45:00Z",
+      "completed": "Decided on Xbee module",
+      "consolidatedAt": "2026-12-10T04:48:00Z",
+      "date": "2026-12-09",
+      "helped": [],
+      "helpedBy": [
+        "alex"
+      ],
+      "member": "lucie",
+      "next": "Learn more about XCTU and Xbee Studio",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-10T00:05:15.092Z",
+      "workedOn": "Researched Xbee modules and specs, pros and cons, looked into how XCTU works"
+    },
+    "updatedAt": "2026-12-10T04:42:17.049295Z",
+    "version": 3
+  },
   "5wdrhx0md270opvofv7l": {
     "data": {
       "blockers": "",
@@ -458,6 +482,35 @@
     "updatedAt": "2026-12-04T04:42:11.680624Z",
     "version": 3
   },
+  "ras9k5s5z9yjk9pmc0pb": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "0e0ff099f47a34dd589a2050f5a568ea8a96b5bf",
+      "committedAt": "2026-12-10T04:45:00Z",
+      "completed": "CubeMX pin layout for sensors.",
+      "consolidatedAt": "2026-12-10T04:48:00Z",
+      "date": "2026-12-09",
+      "helped": [],
+      "helpedBy": [
+        "alex"
+      ],
+      "member": "max",
+      "next": "Finish KiCad schematic.",
+      "parts": [],
+      "photos": [
+        {
+          "asset": "a39d9113aeb0c1440ab601c3f8789808",
+          "path": "photos/2026-12-09-a39d9113ae.jpg"
+        }
+      ],
+      "status": "consolidated",
+      "submittedAt": "2026-12-10T00:00:46.138Z",
+      "workedOn": "I configured and constructed the pin layout for my barometer and IMU on our CPU in CubeMX. I began the KiCad schematic of the sensor suite."
+    },
+    "updatedAt": "2026-12-10T04:42:17.057077Z",
+    "version": 3
+  },
   "rd1zchuzndsw1utj4d8e": {
     "data": {
       "blockers": "",
@@ -503,6 +556,31 @@
       "workedOn": "Created catalog for BHR batteries"
     },
     "updatedAt": "2026-12-02T04:41:28.849795Z",
+    "version": 3
+  },
+  "t80omfczci6czm25mvet": {
+    "data": {
+      "blockers": "",
+      "collabNote": "",
+      "commit": "0e0ff099f47a34dd589a2050f5a568ea8a96b5bf",
+      "committedAt": "2026-12-10T04:45:00Z",
+      "completed": "",
+      "consolidatedAt": "2026-12-10T04:48:00Z",
+      "date": "2026-12-09",
+      "helped": [
+        "lucie",
+        "max"
+      ],
+      "helpedBy": [],
+      "member": "alex",
+      "next": "",
+      "parts": [],
+      "photos": [],
+      "status": "consolidated",
+      "submittedAt": "2026-12-10T00:02:24.308Z",
+      "workedOn": "Researched XB Pro HPX900 compared with XBee Pro HP900. Created documentation files for sensors and telemetry sub-systems. Spoke with Nikos about potentially using the XBee system for telemetry between the rocket and the GSE."
+    },
+    "updatedAt": "2026-12-10T04:42:17.064501Z",
     "version": 3
   },
   "u68qxujamklmm3fmtsi9": {

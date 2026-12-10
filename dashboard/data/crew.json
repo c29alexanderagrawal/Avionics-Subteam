@@ -27,19 +27,19 @@
           "text": "Published the Starter Flight Computer parts list and Lessons 1–3 for the new-member practice board."
         }
       ],
-      "consolidatedAt": "2026-12-09T04:41:25Z",
-      "focus": "Choosing the comp rocket's telemetry radio and planning pyro/recovery testing, alongside turning the FAR-OUT rules into per-subsystem requirements. On Dec 8 he went over a weighted trade-study spreadsheet with Lucie to decide between the RFD900x and XBee-PRO 900HP radios, and with Peter discussed how to test a dual-separation dual-deploy system, whether to build a standalone MOSFET pyro test board now or integrate it into the full board later, and using a Blue Raven altimeter to test the pyro system. On Dec 7 he added the avionics-related FAR-OUT requirements to each subsystem's requirements.md in the repo and checked the feasibility of the XBee Pro and RFD900x modules.",
+      "consolidatedAt": "2026-12-10T04:48:00Z",
+      "focus": "Selecting the comp rocket's XBee telemetry radio and planning pyro/recovery testing, while documenting the sensors and telemetry subsystems. On Dec 9 he compared the XBee-PRO XB HPX900 against the XBee-PRO 900HP, created documentation files for the sensors and telemetry subsystems, and talked with Nikos from GSE about using an XBee link for rocket-to-GSE telemetry; he also helped Lucie settle on an XBee module and helped Max with the sensor pin layout. On Dec 8 he went over the RFD900x vs XBee trade-study spreadsheet with Lucie and discussed with Peter how to test a dual-separation dual-deploy system, whether to build a standalone MOSFET pyro test board now, and using a Blue Raven altimeter to test the pyro system.",
       "latest": {
         "blockers": "",
         "collabNote": "",
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "helped": [
           "lucie",
-          "peter"
+          "max"
         ],
         "helpedBy": [],
         "next": "",
-        "workedOn": "Discussed usage of a comparison excel sheet to determine whether it is better to use the RFD900x or the XB Pro telemetry module. Discussed how to test dual sep dual deploy system and whether to build mosfet test board now or integrate into full board later. Discussed possibilities of using the Blue Raven Altemeter to test the pyro system"
+        "workedOn": "Researched XB Pro HPX900 compared with XBee Pro HP900. Created documentation files for sensors and telemetry sub-systems. Spoke with Nikos about potentially using the XBee system for telemetry between the rocket and the GSE."
       },
       "name": "Alex",
       "parts": [],
@@ -81,6 +81,10 @@
       ],
       "recentUpdates": [
         {
+          "date": "2026-12-09",
+          "workedOn": "Researched XB Pro HPX900 compared with XBee Pro HP900. Created documentation files for sensors and telemetry sub-systems. Spoke with Nikos about potentially using the XBee system for telemetry between the rocket and the GSE."
+        },
+        {
           "date": "2026-12-08",
           "workedOn": "Discussed usage of a comparison excel sheet to determine whether it is better to use the RFD900x or the XB Pro telemetry module. Discussed how to test dual sep dual deploy system and whether to build mosfet test board now or integrate into full board later. Discussed possibilities of using the Blue Raven Altemeter to test the pyro system"
         },
@@ -107,15 +111,16 @@
         {
           "date": "2026-11-18",
           "workedOn": "Implemented AI functionality so MCD Daily Updates can be pushed to Aydan's technical log google sheets."
-        },
-        {
-          "date": "2026-11-18",
-          "workedOn": "Discussed implementation of airbrakes and necessary sensors to provide realistic simulations."
         }
       ],
       "role": "Primary flight computer",
       "teamwork": {
         "external": [
+          {
+            "count": 1,
+            "name": "Nikos",
+            "subteam": "GSE"
+          },
           {
             "count": 1,
             "name": "Jacob Peay",
@@ -139,7 +144,7 @@
         ],
         "helped": [
           {
-            "count": 6,
+            "count": 8,
             "member": "lucie"
           },
           {
@@ -147,7 +152,7 @@
             "member": "peter"
           },
           {
-            "count": 2,
+            "count": 4,
             "member": "max"
           },
           {
@@ -173,13 +178,13 @@
             "member": "max"
           }
         ],
-        "summary": "Worked with Lucie on the telemetry radio trade study, radio requirements and her tooling setup, with Peter on pyro testing and the Mojave Sphinx recovery system, and with Max on the STM32H743 flight controller and sensors. Also worked with Caleb, Dean Dezel and Nathan Aldridge on airbrakes sensing and controls requirements."
+        "summary": "Worked with Lucie on the telemetry radio trade study and the XBee pick, with Peter on pyro testing and the Mojave Sphinx recovery system, and with Max on the STM32H743 flight controller and sensor pin layout. Also talked with Nikos (GSE) about XBee telemetry to the ground station, and with Caleb, Dean Dezel and Nathan Aldridge on airbrakes sensing."
       },
-      "updatedAt": "2026-12-08T23:59:33.490Z",
+      "updatedAt": "2026-12-10T00:02:24.308Z",
       "workingOn": []
     },
-    "updatedAt": "2026-12-09T04:41:45.628105Z",
-    "version": 16
+    "updatedAt": "2026-12-10T04:42:11.063442Z",
+    "version": 17
   },
   "caleb": {
     "data": {
@@ -233,25 +238,25 @@
       "accomplishments": [
         {
           "month": "2026-12",
-          "text": "Built a weighted telemetry radio trade study spreadsheet that scores modules from their specs on link margin, data rate, TX current, 3.3 V compatibility, FCC certification, mesh support and price; the RFD900x-US currently ranks first over the XBee-PRO 900HP (7.3 vs 6.8, with mock weights)."
+          "text": "Built a weighted telemetry radio trade study (link margin, data rate, TX current, 3.3 V compatibility, FCC certification, mesh support, price) comparing the RFD900x-US and XBee-PRO 900HP, and used it to settle on an XBee module for the rocket's telemetry radio."
         },
         {
           "month": "2026-11",
           "text": "Wired the starter board's USB subsystem (receptacle, headers and ESD protection) into the KiCad schematic, moving to a smaller USB receptacle after review."
         }
       ],
-      "consolidatedAt": "2026-12-09T04:41:25Z",
-      "focus": "Selecting the telemetry radio for the FAR-OUT rocket, now down to the RFD900x and XBee-PRO 900HP. On Dec 8 she compared the two on range and data rate and added a weighted trade-study spreadsheet to her folder: the RFD900x-US has more link margin (141 vs 134 dB at low rate) and a 500 kbps max rate but draws about 800 mA peak and needs its own 5 V rail, while the XBee-PRO 900HP runs on the 3.3 V rail at 215 mA, supports DigiMesh and costs about $56 versus $199; with the current mock weights the RFD900x ranks first (7.3 vs 6.8). On Dec 3 she started matching the sensor suite's data needs against module capabilities. Next she is firming up specs to make the final pick.",
+      "consolidatedAt": "2026-12-10T04:48:00Z",
+      "focus": "Finalizing the FAR-OUT rocket's telemetry radio, now decided on an XBee module, and getting up to speed on its configuration tools. On Dec 9 she researched XBee module specs and trade-offs, decided on the XBee module with Alex, looked into how Digi's XCTU configuration software works, and talked with Nikos from GSE about the XBee link. On Dec 8 she compared the XBee-PRO 900HP and RFD900x on range and data rate and added the weighted trade-study spreadsheet to her folder (RFD900x: more link margin but ~800 mA peak and its own 5 V rail; XBee-PRO 900HP: 3.3 V at 215 mA, DigiMesh, about $56 vs $199). Next she is learning XCTU and XBee Studio.",
       "latest": {
         "blockers": "",
-        "collabNote": "Narrowed modules down to Xbee Pro and RFD 900x and discussed specs",
-        "date": "2026-12-08",
+        "collabNote": "Decided on Xbee and discussed modules. Also talked to Nikos from GSE about xbee",
+        "date": "2026-12-09",
         "helped": [],
         "helpedBy": [
           "alex"
         ],
-        "next": "Keep researching specs and determine which radio/telemetry module to use",
-        "workedOn": "Compared XBee Pro and 900 Hp and RFD 900x, researching range and data rates"
+        "next": "Learn more about XCTU and Xbee Studio",
+        "workedOn": "Researched Xbee modules and specs, pros and cons, looked into how XCTU works"
       },
       "name": "Lucie",
       "parts": [],
@@ -272,6 +277,10 @@
         }
       ],
       "recentUpdates": [
+        {
+          "date": "2026-12-09",
+          "workedOn": "Researched Xbee modules and specs, pros and cons, looked into how XCTU works"
+        },
         {
           "date": "2026-12-08",
           "workedOn": "Compared XBee Pro and 900 Hp and RFD 900x, researching range and data rates"
@@ -299,7 +308,13 @@
       ],
       "role": "Radio",
       "teamwork": {
-        "external": [],
+        "external": [
+          {
+            "count": 1,
+            "name": "Nikos",
+            "subteam": "GSE"
+          }
+        ],
         "helped": [
           {
             "count": 1,
@@ -308,7 +323,7 @@
         ],
         "helpedBy": [
           {
-            "count": 6,
+            "count": 8,
             "member": "alex"
           },
           {
@@ -320,41 +335,51 @@
             "member": "max"
           }
         ],
-        "summary": "Worked with Alex on the telemetry radio trade study and radio requirements, with Max and Alex on the flight controller chip and sensor needs, and with Caleb and Alex on how the radio connects to GSE."
+        "summary": "Worked with Alex on the telemetry radio trade study and the XBee decision, with Max and Alex on sensor data needs, and with Caleb and Alex on how the radio connects to GSE. Also talked with Nikos (GSE) about the XBee link."
       },
-      "updatedAt": "2026-12-09T00:04:02.902Z",
+      "updatedAt": "2026-12-10T00:05:15.092Z",
       "workingOn": []
     },
-    "updatedAt": "2026-12-09T04:41:45.635203Z",
-    "version": 8
+    "updatedAt": "2026-12-10T04:42:11.071441Z",
+    "version": 9
   },
   "max": {
     "data": {
       "accomplishments": [
         {
           "month": "2026-12",
-          "text": "Selected the sensor suite's IMU (BMI270, after reviewing its circuitry and pin layout against Caleb's needs) and barometer (BMP390), and mapped which pins and lines the two can share for the KiCad schematic."
+          "text": "Selected the sensor suite's IMU (BMI270) and barometer (BMP390), mapped which pins and lines they can share, and completed their pin layout on the flight computer's MCU in CubeMX."
         }
       ],
-      "consolidatedAt": "2026-12-04T04:45:00Z",
-      "focus": "Designing the sensor suite for the FAR-OUT flight computer. On Dec 3 he finalized the BMP390 as the barometer (two units) alongside the BMI270 IMU and worked out which pins and lines the two sensors can share ahead of the sensor-suite KiCad schematic. He discussed the IMU's operating mode with Lucie so she can check it against her radio candidates, and went over the STM32H743ZIT6 flight controller with Alex to prepare for CubeMX pin assignments. Next he will start the KiCad schematic and CubeMX layout.",
+      "consolidatedAt": "2026-12-10T04:48:00Z",
+      "focus": "Designing the sensor suite for the FAR-OUT flight computer, now moving from pin planning into the KiCad schematic. On Dec 9 he configured the pin layout for the BMP390 barometer and BMI270 IMU on the flight computer's MCU in STM32CubeMX, with help from Alex, and started the sensor-suite KiCad schematic. On Dec 3 he finalized the BMP390 (two units) alongside the BMI270 and worked out which pins and lines the two can share. Next he will finish the KiCad schematic.",
       "latest": {
         "blockers": "",
         "collabNote": "",
-        "date": "2026-12-03",
-        "helped": [
-          "lucie"
-        ],
+        "date": "2026-12-09",
+        "helped": [],
         "helpedBy": [
           "alex"
         ],
-        "next": "I plan to start my KiCad schematic and CubeMX layout.",
-        "workedOn": "I finalized the Barometer to be the BMP390. I then figured out which pins the BMI270 and BMP390 could share and which could have shared lines in preparation for the sensor suite KiCad schematic. I also discussed the mode that the IMU will be in so that she could compare specs and requirements with radios she is researching. I also discussed the chip for the flight controller we will be using  (STM32H743ZIT6) with Alex to get an idea for the future CubeMX pin assignments."
+        "next": "Finish KiCad schematic.",
+        "workedOn": "I configured and constructed the pin layout for my barometer and IMU on our CPU in CubeMX. I began the KiCad schematic of the sensor suite."
       },
       "name": "Max",
       "parts": [],
-      "photos": [],
+      "photos": [
+        {
+          "addedAt": "2026-12-10T00:00:46.138Z",
+          "asset": "a39d9113aeb0c1440ab601c3f8789808",
+          "caption": "I configured and constructed the pin layout for my barometer and IMU on our CPU in CubeMX. I began the KiCad schematic of the sensor suite.",
+          "date": "2026-12-09",
+          "path": "photos/2026-12-09-a39d9113ae.jpg"
+        }
+      ],
       "recentUpdates": [
+        {
+          "date": "2026-12-09",
+          "workedOn": "I configured and constructed the pin layout for my barometer and IMU on our CPU in CubeMX. I began the KiCad schematic of the sensor suite."
+        },
         {
           "date": "2026-12-03",
           "workedOn": "I finalized the Barometer to be the BMP390. I then figured out which pins the BMI270 and BMP390 could share and which could have shared lines in preparation for the sensor suite KiCad schematic. I also discussed the mode that the IMU will be in so that she could compare specs and requirements with radios she is researching. I also discussed the chip for the flight controller we will be using  (STM32H743ZIT6) with Alex to get an idea for the future CubeMX pin assignments."
@@ -387,7 +412,7 @@
         ],
         "helpedBy": [
           {
-            "count": 2,
+            "count": 4,
             "member": "alex"
           },
           {
@@ -395,13 +420,13 @@
             "member": "caleb"
           }
         ],
-        "summary": "Worked with Lucie on the IMU mode for her telemetry planning, with Alex on the STM32H743ZIT6 flight controller and scoring-data sensor requirements, and with Caleb on IMU configuration."
+        "summary": "Worked with Alex on the STM32H743ZIT6 flight controller and the sensors' CubeMX pin layout, with Lucie on the IMU mode for her telemetry planning, and with Caleb on IMU configuration."
       },
-      "updatedAt": "2026-12-03T23:57:40.978Z",
+      "updatedAt": "2026-12-10T00:00:46.138Z",
       "workingOn": []
     },
-    "updatedAt": "2026-12-04T04:42:06.001396Z",
-    "version": 5
+    "updatedAt": "2026-12-10T04:42:11.0797Z",
+    "version": 6
   },
   "peter": {
     "data": {
